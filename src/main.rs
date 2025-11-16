@@ -1,4 +1,4 @@
-use skeleton::run;
+use newsletter::startup::*;
 use std::net::TcpListener;
 
 #[tokio::main]
