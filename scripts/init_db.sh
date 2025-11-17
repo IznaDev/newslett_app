@@ -42,7 +42,7 @@ until pg_isready -h localhost -p 5432 -U postgres; do
     sleep 1
 done
 
-export DATABASE_URL=postgres://${DB_USER}:${DB_PASSWORD}@localhost:${DB_PORT}/${DB_NAME}
+export DATABASE_URL=postgres://${DB_USER}:${DB_PASSWORD}@127.0.0.1:${DB_PORT}/${DB_NAME}
 
 sqlx database create
 sqlx migrate run
